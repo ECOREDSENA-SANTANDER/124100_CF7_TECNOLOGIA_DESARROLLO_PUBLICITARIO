@@ -5,7 +5,25 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 2
-      h1 Tema 2
+      h1 Estructura gráfica del plan
+    
+    p La imagen presenta una tabla relacionada con la planificación de un objetivo, desglosada en diferentes estrategias, actividades, recursos, responsables e indicadores. La estructura general es la siguiente:
+
+    .row.justify-content-center.align-items-center.bg10.mb-5
+      .col-sm-12.col-md-12.col-lg-7 
+        br       
+        .titulo-sexto.color-secundario
+          h5 Figura 4.
+          span
+            | Estructura del plan
+        figure
+          img.p-3(src='@/assets/curso/temas/tema2/tabla1.png' alt=' La tabla señala que para un objetivo pueden existir dos estrategias, cada una con su respectiva estrategia de medios, actividades(4) y sus recursos necesarios, y adicionalmente cada estrategia debe poseer su responsable e indicador.')
+      .col-8.col-md-8.col-lg-5
+        img.mt-4(src='@/assets/curso/temas/tema2/imagen1.svg' alt='')
+
+    
+
+    p Cada estrategia tiene asociadas varias actividades que requieren recursos y un responsable que deberá estar a cargo de las mismas, junto con un indicador para medir su efectividad.
 
 </template>
 

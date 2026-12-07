@@ -16,488 +16,524 @@ export default {
     ActividadController,
   },
   data: () => ({
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: require('@/assets/actividad/imagen5.png'),
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
-    },
     cuestionario: {
       tema: 'Nombre del CF',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión del proceso de comunicación, sus técnicas, medios y elementos para estructurar un plan de comunicación integral.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
-          texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+          texto: '¿Qué caracteriza la comunicación empresarial de doble vía?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Difundir mensajes sin habilitar canales de respuesta.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+                'Incorporar las respuestas del consumidor en las decisiones.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Concentrar la comunicación en anuncios institucionales.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Transmitir información únicamente desde la empresa.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Una marca publica un video y recibe consultas de sus clientes. ¿Qué elemento representan las consultas?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'El código audiovisual.', esCorrecta: false },
+            { id: 'b', texto: 'El canal de difusión.', esCorrecta: false },
+            { id: 'c', texto: 'El mensaje inicial.', esCorrecta: false },
+            { id: 'd', texto: 'La realimentación.', esCorrecta: true },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'En una campaña de lanzamiento, ¿quién cumple el papel de anunciante?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'La empresa propietaria de la marca promocionada.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'El público que recibe la comunicación.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'El medio por el que circula el anuncio.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'El consumidor que recomienda el producto.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Una empresa utiliza lenguaje gráfico y textual en una pieza. ¿Qué elemento del proceso está definiendo?',
+          imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'El receptor.', esCorrecta: false },
+            { id: 'b', texto: 'El canal.', esCorrecta: false },
+            { id: 'c', texto: 'El código.', esCorrecta: true },
+            { id: 'd', texto: 'La realimentación.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
+          texto:
+            '¿Qué técnica corresponde a la contratación de un espacio para difundir un anuncio comercial?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Publicidad.', esCorrecta: true },
+            { id: 'b', texto: 'Relaciones públicas.', esCorrecta: false },
+            { id: 'c', texto: 'Propaganda.', esCorrecta: false },
+            { id: 'd', texto: 'Prensa gratuita.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
+            'Una empresa organiza encuentros con sus aliados para fortalecer la confianza institucional. ¿Qué técnica aplica?',
+          imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Promoción de ventas.', esCorrecta: false },
+            { id: 'b', texto: 'Publicidad pagada.', esCorrecta: false },
+            { id: 'c', texto: 'Relaciones públicas.', esCorrecta: true },
+            { id: 'd', texto: 'Propaganda.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
+            'Un colectivo difunde una idea para conseguir adhesión a una causa, sin buscar una venta. ¿Qué técnica emplea?',
+          imagen: require('@/assets/actividad/imagen7.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Promoción de ventas.', esCorrecta: false },
+            { id: 'b', texto: 'Publicidad comercial.', esCorrecta: false },
+            { id: 'c', texto: 'Mercadeo directo.', esCorrecta: false },
+            { id: 'd', texto: 'Propaganda.', esCorrecta: true },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
+            'Un periódico publica espontáneamente una noticia sobre una marca sin cobrarle por el espacio. ¿Qué técnica representa?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Publicidad pagada.', esCorrecta: false },
+            { id: 'b', texto: 'Prensa gratuita.', esCorrecta: true },
+            { id: 'c', texto: 'Promoción de ventas.', esCorrecta: false },
+            { id: 'd', texto: 'Mercadeo directo.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto:
+            'Una tienda ofrece cupones válidos durante tres días para incentivar compras. ¿Qué técnica utiliza?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Relaciones públicas.', esCorrecta: false },
+            { id: 'b', texto: 'Propaganda.', esCorrecta: false },
+            { id: 'c', texto: 'Promoción de ventas.', esCorrecta: true },
+            { id: 'd', texto: 'Prensa gratuita.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            '¿Qué factores deben orientar la selección de medios de comunicación?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Perfil del público, presupuesto y características del producto.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'Identidad visual, organigrama y antigüedad de la empresa.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Número de proveedores, inventario y horarios laborales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Preferencias del diseñador, mobiliario y ubicación administrativa.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            'Una empresa requiere difundir cuñas auditivas a una audiencia regional. ¿Qué medio convencional resulta adecuado?',
+          imagen: require('@/assets/actividad/imagen1.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Revista.', esCorrecta: false },
+            { id: 'b', texto: 'Prensa escrita.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'Publicidad exterior impresa.',
+              esCorrecta: false,
+            },
+            { id: 'd', texto: 'Radio.', esCorrecta: true },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 12,
+          texto: '¿Qué distingue las acciones *BTL* de la comunicación *ATL*?',
           imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'Priorizan la difusión masiva en medios convencionales.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Se orientan a segmentos concretos mediante medios no masivos.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Se concentran en la compra de espacios televisivos.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Buscan alcanzar audiencias generales mediante prensa nacional.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 12,
-          texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Una marca realiza una intervención creativa en una plaza pública aprovechando su mobiliario. ¿Qué acción desarrolla?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
+              texto: 'Exhibición en el punto de venta.',
               esCorrecta: false,
             },
+            { id: 'b', texto: 'Publicidad en revistas.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'Promoción mediante cupones digitales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Mercadeo en espacios públicos.',
+              esCorrecta: true,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Un supermercado reorganiza la exhibición de productos para favorecer su promoción. ¿Qué técnica aplica?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
+            { id: 'a', texto: 'Relaciones públicas.', esCorrecta: false },
+            { id: 'b', texto: '*Merchandising*.', esCorrecta: true },
+            { id: 'c', texto: 'Prensa gratuita.', esCorrecta: false },
+            { id: 'd', texto: 'Publicidad radial.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Una marca invita a consumidores a participar en una experiencia interactiva para favorecer su recordación. ¿Qué acción realiza?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Publicidad en prensa.', esCorrecta: false },
+            {
+              id: 'b',
+              texto: 'Difusión de cuñas radiales.',
+              esCorrecta: false,
+            },
+            { id: 'c', texto: 'Activación de marca.', esCorrecta: true },
+            { id: 'd', texto: 'Pauta en revistas.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué insumos se requieren antes de estructurar el plan de comunicación?',
+          imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Descripción del producto, segmentación y objetivos de *marketing*.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Actividades, responsables e indicadores finales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Recursos técnicos, tecnológicos y financieros ejecutados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Piezas terminadas, informes de resultados y facturas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Cuál de los siguientes objetivos cumple con los criterios *SMART*?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Mejorar la comunicación con todos los consumidores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Aumentar un 10% las solicitudes de información en tres meses.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Incrementar considerablemente la presencia de la marca.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Generar más interacción cuando sea posible.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            'Una empresa ofrece tarjetas de puntos para conservar a sus clientes actuales. ¿Qué estrategia desarrolla?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: '*Marketing* de captación.', esCorrecta: false },
+            { id: 'b', texto: 'Estrategia de marca única.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'Estrategia de diferenciación corporativa.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '*Marketing* de fidelización.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué función cumplen los responsables en el plan de comunicación?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Coordinar actividades y gestionar los recursos requeridos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Establecer únicamente el lenguaje gráfico de las piezas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Definir exclusivamente la segmentación del mercado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Sustituir los indicadores por opiniones personales.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            'Si el objetivo es aumentar las inscripciones en un 15% en dos meses, ¿qué indicador permite evaluar su cumplimiento?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Cantidad de canales disponibles para anunciarse.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Número de integrantes del equipo creativo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Porcentaje de incremento de inscripciones en dos meses.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Valor de los equipos utilizados en la campaña.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del plan de comunicación.',
+          mensaje_incorrecto:
+            'Repase los contenidos del plan de comunicación para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Continúe aplicando sus conocimientos en la elaboración de planes de comunicación.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Repase el proceso, las técnicas, los medios y la estructura del plan de comunicación e intente nuevamente.',
     },
   }),
 }
