@@ -95,7 +95,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/CF7_124100_DU.pdf',
+        download: 'downloads/CF7_124100_DU.zip',
       },
       {
         icono: 'fas fa-download',
